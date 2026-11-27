@@ -1,0 +1,7 @@
+table_name,column_name,clean_records,duplicates_resolved,missing_values,completeness_pct,outliers_z3,start_date,end_date
+fact_consumer_loans,consumer_loan,27,19,0,100.0,0,2024-07-01,2026-09-01
+fact_consumer_loans,housing_loan,27,19,0,100.0,0,2024-07-01,2026-09-01
+fact_consumer_loans,auto_loan,27,19,0,100.0,0,2024-07-01,2026-09-01
+fact_consumer_loans,other_consumer_loan,27,19,0,100.0,0,2024-07-01,2026-09-01
+fact_consumer_loans,total_loan,27,19,0,100.0,0,2024-07-01,2026-09-01
+dim_policy_rate,policy_rate,14,0,0,100.0,0,2005-01-01,2026-10-01
